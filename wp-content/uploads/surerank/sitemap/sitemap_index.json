@@ -1,0 +1,22 @@
+[
+    {
+        "link": "http:\/\/localhost\/Wordpress\/wordpress\/post-type-page-sitemap-1.xml",
+        "updated": "2026-07-10T08:33:31+07:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Wordpress\/wordpress\/post-type-post-sitemap-1.xml",
+        "updated": "2026-07-10T08:33:31+07:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Wordpress\/wordpress\/post-type-wcr_koleksi-sitemap-1.xml",
+        "updated": "2026-07-10T08:33:31+07:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Wordpress\/wordpress\/taxonomy-type-category-sitemap-1.xml",
+        "updated": "2026-07-10T08:33:31+07:00"
+    },
+    {
+        "link": "http:\/\/localhost\/Wordpress\/wordpress\/taxonomy-type-wcr_kategori-sitemap-1.xml",
+        "updated": "2026-07-10T08:33:31+07:00"
+    }
+]
